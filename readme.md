@@ -128,6 +128,7 @@ With the taxon ids, we also looked in uniprot for their proteomes, and the respe
 
 ## Reference
 Martins YC, Cerqueira E Costa MO, Palumbo MC, F Do Porto D, Custódio FL, Trevizani R, Nicolás MF. PAPreC: A Pipeline for Antigenicity Prediction Comparison Methods across Bacteria. ACS Omega. 2025 Feb 3;10(6):5415-5429. doi: 10.1021/acsomega.4c07147. PMID: 39989760; PMCID: PMC11840615.
+Link: https://pubs.acs.org/acsodf/article/10/6/5415/3651968/PAPreC-A-Pipeline-for-Antigenicity-Prediction
 
 ## Bug Report
 Please, use the [Issues](https://github.com/YasCoMa/paprec_pipeline/issues) tab to report any bug.
